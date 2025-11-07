@@ -1,104 +1,155 @@
-# Implementation Plan: [FEATURE]
+# Strategic Execution Plan: [INITIATIVE]
 
-**Branch**: `[###-feature-name]` | **Date**: [DATE] | **Spec**: [link]
-**Input**: Feature specification from `/specs/[###-feature-name]/spec.md`
+**Initiative Branch**: `[###-initiative-name]` | **Date**: [DATE] | **Spec**: [link]
+**Input**: Strategic specification from `/specs/[###-initiative-name]/spec.md`
 
 **Note**: This template is filled in by the `/speckit.plan` command. See `.specify/templates/commands/plan.md` for the execution workflow.
 
-## Summary
+## Strategic Summary
 
-[Extract from feature spec: primary requirement + technical approach from research]
+[Extract from strategic spec: primary objective + strategic approach from research]
 
-## Technical Context
+## Strategic Context
 
 <!--
-  ACTION REQUIRED: Replace the content in this section with the technical details
-  for the project. The structure here is presented in advisory capacity to guide
-  the iteration process.
+  ACTION REQUIRED: Replace the content in this section with the strategic context
+  for the initiative. The structure here is presented in advisory capacity to guide
+  the strategic execution process.
 -->
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
-**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [single/web/mobile - determines source structure]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
-**Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+**Strategic Priority**: [e.g., Market Expansion, Product Innovation, Operational Excellence or NEEDS CLARIFICATION]
+**Business Impact**: [e.g., Revenue growth, Cost reduction, Market position or NEEDS CLARIFICATION]
+**Stakeholders**: [e.g., Internal teams, Customers, Partners or NEEDS CLARIFICATION]
+**Timeline**: [e.g., Q1-Q2 2024, 6-month initiative, 18-month plan or NEEDS CLARIFICATION]
+**Budget Consideration**: [if applicable, e.g., ROI targets, resource allocation or N/A]
+**Risk Tolerance**: [e.g., Conservative, Moderate, Aggressive or NEEDS CLARIFICATION]
+**Success Metrics**: [e.g., KPIs, business outcomes or NEEDS CLARIFICATION]
+**Dependencies**: [e.g., Other initiatives, market conditions or NEEDS CLARIFICATION]
+**Market Context**: [e.g., Competitive landscape, regulatory environment or NEEDS CLARIFICATION]
 
-## Constitution Check
+## Strategic Alignment Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+[Gates determined based on strategic alignment with organizational goals]
 
-## Project Structure
+## Strategic Implementation Structure
 
-### Documentation (this feature)
+### Documentation (this initiative)
 
 ```text
-specs/[###-feature]/
+specs/[###-initiative]/
 ├── plan.md              # This file (/speckit.plan command output)
 ├── research.md          # Phase 0 output (/speckit.plan command)
-├── data-model.md        # Phase 1 output (/speckit.plan command)
-├── quickstart.md        # Phase 1 output (/speckit.plan command)
+├── business-model.md    # Phase 1 output (/speckit.plan command)
+├── implementation-guide.md  # Phase 1 output (/speckit.plan command)
 ├── contracts/           # Phase 1 output (/speckit.plan command)
 └── tasks.md             # Phase 2 output (/speckit.tasks command - NOT created by /speckit.plan)
 ```
 
-### Source Code (repository root)
+### Execution Workstreams (organizational structure)
 <!--
-  ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
-  for this feature. Delete unused options and expand the chosen structure with
-  real paths (e.g., apps/admin, packages/something). The delivered plan must
+  ACTION REQUIRED: Replace the placeholder structure below with the concrete organizational layout
+  for this initiative. Delete unused options and expand the chosen structure with
+  real organizational units (e.g., business units, teams, departments). The delivered plan must
   not include Option labels.
 -->
 
 ```text
-# [REMOVE IF UNUSED] Option 1: Single project (DEFAULT)
-src/
-├── models/
-├── services/
-├── cli/
-└── lib/
+# [REMOVE IF UNUSED] Option 1: Single Business Unit (DEFAULT)
+business-unit/
+├── strategy/
+├── operations/
+├── finance/
+└── technology/
 
-tests/
-├── contract/
-├── integration/
-└── unit/
+# [REMOVE IF UNUSED] Option 2: Cross-Functional Program (when multiple departments involved)
+product-team/
+├── product-management/
+├── engineering/
+├── design/
+└── go-to-market/
 
-# [REMOVE IF UNUSED] Option 2: Web application (when "frontend" + "backend" detected)
-backend/
-├── src/
-│   ├── models/
-│   ├── services/
-│   └── api/
-└── tests/
+marketing-team/
+├── brand/
+├── digital/
+├── content/
+└── analytics/
 
-frontend/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   └── services/
-└── tests/
+# [REMOVE IF UNUSED] Option 3: Enterprise Initiative (when "organization-wide" detected)
+executive/
+├── strategy-office/
+├── business-development/
+└── transformation-office
 
-# [REMOVE IF UNUSED] Option 3: Mobile + API (when "iOS/Android" detected)
-api/
-└── [same as backend above]
+business-units/
+├── sales/
+├── operations/
+├── finance/
+└── customer-success
 
-ios/ or android/
-└── [platform-specific structure: feature modules, UI flows, platform tests]
+# [REMOVE IF UNUSED] Option 4: External Partnership (when "partner" detected)
+internal-team/
+└── [core team structure]
+
+partner-organization/
+└── [collaboration structure]
 ```
 
-**Structure Decision**: [Document the selected structure and reference the real
-directories captured above]
+**Execution Decision**: [Document the selected organizational structure and reference the real workstreams captured above]
 
-## Complexity Tracking
 
-> **Fill ONLY if Constitution Check has violations that must be justified**
+## Risk Management Framework
 
-| Violation | Why Needed | Simpler Alternative Rejected Because |
-|-----------|------------|-------------------------------------|
-| [e.g., 4th project] | [current need] | [why 3 projects insufficient] |
-| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient] |
+<!--
+  ACTION REQUIRED: Populate with strategic risks specific to this initiative.
+-->
+
+### Strategic Risks
+
+- **SR-001**: [Market risk, e.g., "Competitive response could reduce market opportunity by 30%"]
+- **SR-002**: [Execution risk, e.g., "Resource constraints could delay timeline by 2 quarters"]
+- **SR-003**: [Technology risk, e.g., "Technical dependencies could limit feature scope"]
+- **SR-004**: [Organizational risk, e.g., "Stakeholder alignment could impact adoption rates"]
+
+### Mitigation Strategies
+
+- **MS-001**: [Specific mitigation for SR-001]
+- **MS-002**: [Specific mitigation for SR-002]
+- **MS-003**: [Specific mitigation for SR-003]
+- **MS-004**: [Specific mitigation for SR-004]
+
+## Communication & Change Management
+
+### Stakeholder Communication Plan
+- **Executive Leadership**: Monthly strategic briefings
+- **Implementation Teams**: Weekly progress updates
+- **Business Stakeholders**: Bi-weekly impact assessments
+- **External Partners**: Quarterly alignment reviews
+- **End Users/Customers**: Regular feedback and communication
+
+### Change Management Framework
+- **Change Impact Assessment**: [How changes are evaluated]
+- **Stakeholder Engagement**: [How stakeholders are involved in changes]
+- **Rollout Strategy**: [How changes are implemented across the organization]
+- **Success Measurement**: [How change adoption and effectiveness is measured]
+
+## Resource Management
+
+### Human Resources
+- **Core Team**: [Size, skills, availability]
+- **Extended Team**: [Supporting roles and part-time contributors]
+- **External Resources**: [Consultants, vendors, partners]
+- **Skill Development**: [Training and capability building needs]
+
+### Financial Resources
+- **Budget Allocation**: [Initial budget and contingency]
+- **Cost Tracking**: [How expenses are monitored and controlled]
+- **ROI Measurement**: [How return on investment is calculated]
+- **Budget Approval Process**: [How additional funds are secured]
+
+### Infrastructure & Technology
+- **Platform Requirements**: [Technology infrastructure needed]
+- **Tooling & Systems**: [Software and hardware requirements]
+- **Security & Compliance**: [Security and regulatory requirements]
+- **Scalability Planning**: [How systems support growth]
