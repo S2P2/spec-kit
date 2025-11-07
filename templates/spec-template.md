@@ -1,115 +1,117 @@
-# Feature Specification: [FEATURE NAME]
+# Strategic Objective/Initiative Specification: [OBJECTIVE NAME]
 
-**Feature Branch**: `[###-feature-name]`  
-**Created**: [DATE]  
-**Status**: Draft  
-**Input**: User description: "$ARGUMENTS"
+**Initiative Branch**: `[###-initiative-name]`
+**Created**: [DATE]
+**Status**: Draft
+**Input**: Strategic description: "$ARGUMENTS"
 
-## User Scenarios & Testing *(mandatory)*
+## Strategic Objectives & Milestones *(mandatory)*
 
 <!--
-  IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
-  Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
-  you should still have a viable MVP (Minimum Viable Product) that delivers value.
-  
-  Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
-  Think of each story as a standalone slice of functionality that can be:
-  - Developed independently
-  - Tested independently
-  - Deployed independently
-  - Demonstrated to users independently
+  IMPORTANT: Strategic objectives should be PRIORITIZED as business outcomes ordered by strategic importance.
+  Each objective must be INDEPENDENTLY MEASURABLE - meaning if you achieve just ONE of them,
+  you should still have meaningful business value and progress toward the overall strategy.
+
+  Assign priorities (P1, P2, P3, etc.) to each objective, where P1 is the most critical.
+  Think of each objective as a standalone business outcome that can be:
+  - Pursued independently
+  - Measured independently
+  - Tracked independently
+  - Demonstrated to stakeholders independently
 -->
 
-### User Story 1 - [Brief Title] (Priority: P1)
+### Strategic Objective 1 - [Brief Title] (Priority: P1)
 
-[Describe this user journey in plain language]
+[Describe this strategic objective in plain language]
 
-**Why this priority**: [Explain the value and why it has this priority level]
+**Why this priority**: [Explain the business value and why it has this priority level]
 
-**Independent Test**: [Describe how this can be tested independently - e.g., "Can be fully tested by [specific action] and delivers [specific value]"]
+**Independent Value**: [Describe how this delivers standalone business value - e.g., "Improves [key metric] by [specific amount] and enables [specific capability]"]
 
-**Acceptance Scenarios**:
+**Strategic Milestones**:
 
 1. **Given** [initial state], **When** [action], **Then** [expected outcome]
 2. **Given** [initial state], **When** [action], **Then** [expected outcome]
 
 ---
 
-### User Story 2 - [Brief Title] (Priority: P2)
+### Strategic Objective 2 - [Brief Title] (Priority: P2)
 
-[Describe this user journey in plain language]
+[Describe this strategic objective in plain language]
 
-**Why this priority**: [Explain the value and why it has this priority level]
+**Why this priority**: [Explain the business value and why it has this priority level]
 
-**Independent Test**: [Describe how this can be tested independently]
+**Independent Value**: [Describe how this delivers standalone business value]
 
-**Acceptance Scenarios**:
-
-1. **Given** [initial state], **When** [action], **Then** [expected outcome]
-
----
-
-### User Story 3 - [Brief Title] (Priority: P3)
-
-[Describe this user journey in plain language]
-
-**Why this priority**: [Explain the value and why it has this priority level]
-
-**Independent Test**: [Describe how this can be tested independently]
-
-**Acceptance Scenarios**:
+**Strategic Milestones**:
 
 1. **Given** [initial state], **When** [action], **Then** [expected outcome]
 
 ---
 
-[Add more user stories as needed, each with an assigned priority]
+### Strategic Objective 3 - [Brief Title] (Priority: P3)
 
-### Edge Cases
+[Describe this strategic objective in plain language]
+
+**Why this priority**: [Explain the business value and why it has this priority level]
+
+**Independent Value**: [Describe how this delivers standalone business value]
+
+**Strategic Milestones**:
+
+1. **Given** [initial state], **When** [action], **Then** [expected outcome]
+
+---
+
+[Add more strategic objectives as needed, each with an assigned priority]
+
+### Risk Considerations
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
-  Fill them out with the right edge cases.
+  Fill them out with the right strategic risks and dependencies.
 -->
 
-- What happens when [boundary condition]?
-- How does system handle [error scenario]?
+- What happens if [market condition] changes?
+- How does the organization handle [strategic risk]?
+- What dependencies exist on [external factors]?
 
-## Requirements *(mandatory)*
+## Strategic Requirements *(mandatory)*
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
-  Fill them out with the right functional requirements.
+  Fill them out with the right strategic and organizational requirements.
 -->
 
-### Functional Requirements
+### Business Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **BR-001**: Organization MUST [specific capability, e.g., "establish market presence in [target segment]"]
+- **BR-002**: Organization MUST [specific capability, e.g., "build partnerships with [type of organizations]"]
+- **BR-003**: Leadership MUST be able to [key strategic action, e.g., "track progress against [KPIs]"]
+- **BR-004**: Organization MUST [resource requirement, e.g., "allocate [specific resources] to this initiative"]
+- **BR-005**: Organization MUST [governance requirement, e.g., "maintain accountability through [process]"]
 
 *Example of marking unclear requirements:*
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **BR-006**: Organization MUST [NEEDS CLARIFICATION: budget allocation not specified - financial resources, human capital, or time commitment?]
+- **BR-007**: Organization MUST [NEEDS CLARIFICATION: timeline not specified - quarterly, annual, or multi-year initiative?]
 
-### Key Entities *(include if feature involves data)*
+### Key Stakeholders & Entities *(include if initiative involves multiple parties)*
 
-- **[Entity 1]**: [What it represents, key attributes without implementation]
-- **[Entity 2]**: [What it represents, relationships to other entities]
+- **[Stakeholder/Entity 1]**: [What role they play, key attributes without implementation details]
+- **[Stakeholder/Entity 2]**: [What role they play, relationships to other stakeholders]
 
 ## Success Criteria *(mandatory)*
 
 <!--
-  ACTION REQUIRED: Define measurable success criteria.
-  These must be technology-agnostic and measurable.
+  ACTION REQUIRED: Define measurable strategic success criteria.
+  These must be business-focused and measurable at the organizational level.
 -->
 
-### Measurable Outcomes
+### Strategic Outcomes
 
-- **SC-001**: [Measurable metric, e.g., "Users can complete account creation in under 2 minutes"]
-- **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
-- **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
-- **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+- **SO-001**: [Measurable business metric, e.g., "Achieve [X]% market share in [target segment] within [timeframe]"]
+- **SO-002**: [Measurable operational metric, e.g., "Increase [key process] efficiency by [X]%"]
+- **SO-003**: [Organizational capability metric, e.g., "[X]% of [target group] reports improved [capability/process]"]
+- **SO-004**: [Financial impact metric, e.g., "Generate $[X] in [revenue/cost savings/savings] over [timeframe]"]
+- **SO-005**: [Strategic alignment metric, e.g., "[X]% alignment with [strategic pillar/company value]"]
